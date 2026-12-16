@@ -1,4 +1,4 @@
-# 機種データベースを週1回作り直す。
+# 機種データベースを週1回作り直す（変更があるときだけ書き込む）。
 # 配信用リポジトリの .github/workflows/update-machine-catalog.yml に置く。
 name: update-machine-catalog
 on:
